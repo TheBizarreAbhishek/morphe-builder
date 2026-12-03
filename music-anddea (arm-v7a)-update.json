@@ -1,6 +1,6 @@
 {
-  "version": "v9.46.55 (patches dev.8.mpp)",
-  "versionCode": 47,
-  "zipUrl": "https://github.com/TheBizarreAbhishek/morphe-builder/releases/download/47/music-anddea-module-v9.46.55-arm-v7a.zip",
+  "version": "v9.47.52 (patches patches.reseam)",
+  "versionCode": 50,
+  "zipUrl": "https://github.com/TheBizarreAbhishek/morphe-builder/releases/download/50/music-anddea-module-v9.47.52-arm-v7a.zip",
   "changelog": "https://raw.githubusercontent.com/TheBizarreAbhishek/morphe-builder/update/build.md"
 }

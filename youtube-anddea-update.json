@@ -1,6 +1,6 @@
 {
-  "version": "v21.47.483-SECONDARY (patches dev.9.mpp)",
-  "versionCode": 48,
-  "zipUrl": "https://github.com/TheBizarreAbhishek/morphe-builder/releases/download/48/youtube-anddea-module-v21.47.483-SECONDARY-all.zip",
+  "version": "v21.47.483-SECONDARY (patches patches.reseam)",
+  "versionCode": 50,
+  "zipUrl": "https://github.com/TheBizarreAbhishek/morphe-builder/releases/download/50/youtube-anddea-module-v21.47.483-SECONDARY-all.zip",
   "changelog": "https://raw.githubusercontent.com/TheBizarreAbhishek/morphe-builder/update/build.md"
 }

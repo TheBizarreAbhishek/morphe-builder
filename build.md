@@ -7,11 +7,11 @@ Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouT
 
 [morphe-builder](https://github.com/${GITHUB_REPOSITORY-})
   
-Patches: MorpheApp/patches-2.5.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0)
+Patches: MorpheApp/patches-2.6.0.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)
 
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar    
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
 
 Skipped:  
 Patches: RookieEnough/patches-1.6.6.mpp  
-Patches: anddea/rvx-patches.reseam    
+Patches: anddea/rvx-patches.reseam      
